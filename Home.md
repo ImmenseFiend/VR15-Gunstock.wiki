@@ -72,11 +72,19 @@ Note: make sure the tube is at least 500mm and the Outer Diameter (OD) is 17mm, 
 There are two main magnet sizes used in this build. 10mm x 10mm cylinder magnets and 15mm x 3mm cylinder magnets. I recommend getting a 10pk of 10mm x 10mm magnets for a basic build. The 15mm x 3mm magnets are more specialized and used in the fixed grip, shotgun, and other variations. The hot swap build does not require 15mm x 3mm magnets. 
 
 
-# Picking your parts:
+# Getting Started
 
-Because this is such a large project with many files, deciding which files you need can be very confusing. This section is a guide to helping you navigate the repository. 
+Because this is such a large project with many files, deciding which files you need can be very confusing. This section is a guide to helping you navigate the repository. For organization purposes, each full length stock is broken into 3 sections: Front Half, Core, and Buttstock, with your choice of rail between the Front Half and Core and between the Core and Buttstock. This section will hopefully clear up most confusion, but if you still have any questions, please don't hesitate to ask.
 
-Because the VR15 is a modular Virtual Reality gunstock 
+# Front Half
 
-## Hot swap
-the Hot Swap VR15 variant is 
+The Front Half of the stock has the most variation as it's features most heavily influence the gameplay. There are currently three main variants of Front Halves available
+
+## Hot Swap 
+
+The Hot Swap variants excel at games with climbing such as Population:One or Gunraiders. Their hallmark is the unique ability to detach the front half of the stock from the core, no sling required. This allows you to climb, revive your team mates, or anything that you can normally do without a stock. A plus side is that it's very lightweight. I have beaten Overkill in Beat Saber Expert mode with the stock on my controller in its detached mode as a proof of concept. When not using the front half of the stock, it connects to a waistband clip so its out of the way. Furthermore, there are two main versions of the Hot Swap Stock and the difference between them is purely aesthetic. The OG variant is the first iteration
+
+Fixed (Contractors, Onward, Zero Caliber, Pavlov)
+
+Pump Shotgun 
+
