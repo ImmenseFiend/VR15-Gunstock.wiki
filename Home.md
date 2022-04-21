@@ -14,7 +14,7 @@ If you have any questions, please reach out to me on discord: https://discord.gg
 
 # Basic Parts Needed
 ## Hardware
-Here is a list of non-specialty parts required to assemble. I am not going to give the total number of parts required, just buy a 100pk of the following and you'll be set for at least one VR15 stock
+Here is a list of non-specialty parts required to assemble. I am not going to give the total number of parts required, just buy a 100pk of the following and you'll be set for at least one VR15 stock. Specialty materials will be listed with their respective components.
 
 * M3x20
 * M3x15
