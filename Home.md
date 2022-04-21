@@ -25,6 +25,9 @@ pick up only a 10pk of these guys, you don't need 100 of them for this project
 * M5x12
 * M5 Hex nut
 
+## Magnets
+There are two main magnet sizes used in this build. 10mm x 10mm cylinder magnets and 15mm x 3mm cylinder magnets. I recommend getting a 10pk of 10mm x 10mm magnets for a basic build. The 15mm x 3mm magnets are more specialized and used in the fixed grip, shotgun, and other variations. The hot swap build does not require 15mm x 3mm magnets. 
+
 ## Rail
 
 The Rail is essentially the spine of the stock. The material you choose to be your rail mostly boils down to how much you want to spend on the rail. There are a couple options, each with benefits and drawbacks. (benefits are in **bold**, drawbacks are in _italics_)
@@ -67,3 +70,13 @@ Note: make sure the tube is at least 500mm and the Outer Diameter (OD) is 17mm, 
 
 # Magnets
 There are two main magnet sizes used in this build. 10mm x 10mm cylinder magnets and 15mm x 3mm cylinder magnets. I recommend getting a 10pk of 10mm x 10mm magnets for a basic build. The 15mm x 3mm magnets are more specialized and used in the fixed grip, shotgun, and other variations. The hot swap build does not require 15mm x 3mm magnets. 
+
+
+# Picking your parts:
+
+Because this is such a large project with many files, deciding which files you need can be very confusing. This section is a guide to helping you navigate the repository. 
+
+Because the VR15 is a modular Virtual Reality gunstock 
+
+## Hot swap
+the Hot Swap VR15 variant is 
