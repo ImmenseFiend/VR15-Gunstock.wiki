@@ -63,4 +63,4 @@ Best overall, my strong recommendation
 * _Supply chain inconsistency_
 * _Requires care when cutting_
 
-Note: make sure the tube is at least 500mm and the Outer Diameter (OD) is 17mm, 18mm, 19mm, or 20mm and the Inner Diameter (ID) is 14mm, 15mm, 16mm, 17mm, 18mm, or 19mm
+Note: make sure the tube is at least 500mm and the Outer Diameter (OD) is 17mm, 18mm, 19mm, or 20mm and the Inner Diameter (ID) is 14mm, 15mm, 16mm, 17mm, 18mm, or 19mm.
