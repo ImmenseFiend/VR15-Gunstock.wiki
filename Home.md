@@ -64,3 +64,6 @@ Best overall, my strong recommendation
 * _Requires care when cutting_
 
 Note: make sure the tube is at least 500mm and the Outer Diameter (OD) is 17mm, 18mm, 19mm, or 20mm and the Inner Diameter (ID) is 14mm, 15mm, 16mm, 17mm, 18mm, or 19mm.
+
+# Magnets
+There are two main magnet sizes used in this build. 10mm x 10mm cylinder magnets and 15mm x 3mm cylinder magnets. I recommend getting a 10pk of 10mm x 10mm magnets for a basic build. The 15mm x 3mm magnets are more specialized and used in the fixed grip, shotgun, and other variations. The hot swap build does not require 15mm x 3mm magnets. 
