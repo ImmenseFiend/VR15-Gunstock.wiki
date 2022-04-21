@@ -9,3 +9,7 @@ The first prototype was finished in early March and I have been using this stock
 The VR15 is a Virtual Reality Gunstock **Ecosystem**. I want people to be able to print these parts and "Mr. Potato Head" them into a controller gunstock tailored specifically to their bodies, playstyle, and needs. I also want people to be able to design their own custom attachments. You can design it to fulfil any role, weather you need a precision sniper stock that can crack skulls from a mile away with a folding monopod for stability, or maybe you run SMGs and just need a lightweight and short stock for accurate close range engagements, maybe you travel frequently with your VR setup and prefer a stock that can break down easily for transport. The parts can also be used in conjunction with any other gunstock which is based off of accessories mounted to carbon fiber tubes (bowk, Protube, Noobtube to name a few). 
 
 If you have any questions, please reach out to me on discord: https://discord.gg/buQ2dU56
+
+
+
+## Basic Parts Needed
