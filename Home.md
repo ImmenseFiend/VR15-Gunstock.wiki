@@ -12,4 +12,4 @@ If you have any questions, please reach out to me on discord: https://discord.gg
 
 
 
-## Basic Parts Needed
+# Basic Parts Needed
