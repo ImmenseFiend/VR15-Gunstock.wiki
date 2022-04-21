@@ -13,3 +13,54 @@ If you have any questions, please reach out to me on discord: https://discord.gg
 
 
 # Basic Parts Needed
+## Hardware
+Here is a list of non-specialty parts required to assemble. I am not going to give the total number of parts required, just buy a 100pk of the following and you'll be set for at least one VR15 stock
+
+* M3x20
+* M3x15
+* M3 Square nut
+
+pick up only a 10pk of these guys, you don't need 100 of them for this project
+
+* M5x12
+* M5 Hex nut
+
+## Rail
+
+The Rail is essentially the spine of the stock. The material you choose to be your rail mostly boils down to how much you want to spend on the rail. There are a couple options, each with benefits and drawbacks. (benefits are in **bold**, drawbacks are in _italics_)
+
+### Wood Dowel
+
+Best as a placeholder for Carbon Fiber or Aluminum Tube. Or good for those on a budget.
+
+* **Cheapest**
+* **Easy to cut**
+* **Easy to source**
+* _Breakable_
+
+**Note: If planning to use a wooden dowel in the US, make sure its 3/4in and when you print parts, print out the 19mm or 19.5mm variants of parts**
+
+### Aluminum Tube
+
+Best for heavy stocks such as sniper stocks 
+
+* **Cheapish**
+* **Easy to source**
+* **Least likely to break**
+* **Heavy**
+* _Heavy_
+* _Can be a pain to cut to size_
+
+**Note: If planning to use an Aluminum Tube in the US, make sure its 3/4in and when you print parts, print out the 19mm or 19.5mm variants of parts**
+
+### Carbon Fiber Tube
+
+Best overall, my strong recommendation
+
+* **Premium**
+* **Lightweight**
+* **Cool factor**
+* _Supply chain inconsistency_
+* _Requires care when cutting_
+
+Note: make sure the tube is at least 500mm and the Outer Diameter (OD) is 17mm, 18mm, 19mm, or 20mm and the Inner Diameter (ID) is 14mm, 15mm, 16mm, 17mm, 18mm, or 19mm
