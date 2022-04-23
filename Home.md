@@ -82,7 +82,13 @@ The Front Half of the stock has the most variation as it's features most heavily
 
 ## Hot Swap 
 
-The Hot Swap variants excel at games with climbing such as Population:One or Gunraiders. Their hallmark is the unique ability to detach the front half of the stock from the core, no sling required. This allows you to climb, revive your team mates, or anything that you can normally do without a stock. A plus side is that it's very lightweight. I have beaten Overkill in Beat Saber Expert mode with the stock on my controller in its detached mode as a proof of concept. When not using the front half of the stock, it connects to a waistband clip so its out of the way. Furthermore, there are two main versions of the Hot Swap Stock and the difference between them is purely aesthetic. The OG variant is the first iteration
+The Hot Swap variants excel at games with climbing such as Population:One or Gunraiders. Their hallmark is the unique ability to detach the front half of the stock from the core, no sling required. This allows you to climb, revive your team mates, or anything that you can normally do without a stock. A plus side is that it's very lightweight. I have beaten Overkill in Beat Saber Expert mode with the stock on my controller in its detached mode as a proof of concept. When not using the front half of the stock, it connects to a waistband clip so its out of the way. Furthermore, there are two main versions of the Hot Swap Stock and the difference between them is purely aesthetic. The weight difference is negligible. 
+
+### OG
+
+The OG variant is the first iteration of aesthetic grips. With a more "industrial" look to it as well as having rounded
+
+
 
 Fixed (Contractors, Onward, Zero Caliber, Pavlov)
 
