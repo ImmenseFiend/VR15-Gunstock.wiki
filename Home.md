@@ -88,9 +88,7 @@ The Hot Swap variants excel at games with climbing such as Population:One or Gun
 
 The OG variant is the first iteration of aesthetic grips. With a more "industrial" look to it as well as having rounded grips.
 
-https://github.com/ImmenseFiend/VR15-Gunstock/blob/main/Pictures/Slicer%20Pics/CE3_Foregrip%20OG%2017.5mm%20-%20Ultimaker%20Cura%204_23_2022%2011_46_56%20AM%20(2).png
-
-
+![](https://github.com/ImmenseFiend/VR15-Gunstock/blob/main/Pictures/Slicer%20Pics/CE3_Foregrip%20OG%2017.5mm%20-%20Ultimaker%20Cura%204_23_2022%2011_46_56%20AM%20(2).png)
 
 Fixed (Contractors, Onward, Zero Caliber, Pavlov)
 
