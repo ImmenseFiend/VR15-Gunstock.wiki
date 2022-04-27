@@ -90,7 +90,6 @@ The OG variant is the first iteration of aesthetic front grips. With a more "ind
 
 ![](https://github.com/ImmenseFiend/VR15-Gunstock/blob/main/Pictures/Slicer%20Pics/CE3_Foregrip%20OG%2017.5mm%20-%20Ultimaker%20Cura%204_23_2022%2011_46_56%20AM%20(2).png)
 
-Fixed (Contractors, Onward, Zero Caliber, Pavlov)
 
 ### V-Series variant
 
@@ -100,6 +99,14 @@ The V-Series is the 2nd iteration of the aesthetic front grips. The name V-Serie
 
 ## Fixed Grip
 
-The Fixed grip is a solution designed for military simulator shooters. It uses an entirely original "magnetic ratcheting" attachment system. The user inserts the male piece into the female piece and the user is able to rotate their controller around the connection axis to adjust their grip on the firearm they prefer to use in game. The mechanism only allows for forward rotation, not backwards so proper shoulder pressure can be achieved to assist with some aspects of aiming. To release the connection, push your offhand controller away from you. 
+The Fixed grip is a solution designed for military simulator shooters such as Contractors, Onward, Zero Caliber, or Pavlov. It uses an entirely original "magnetic ratcheting" attachment system. The user inserts the male piece into the female piece and the user is able to rotate their controller around the connection axis to adjust their grip on the firearm they prefer to use in game. The mechanism only allows for forward rotation, not backwards so proper shoulder pressure can be achieved to assist with some aspects of aiming. To release the connection, push your offhand controller away from you. 
 
 ![](https://github.com/ImmenseFiend/VR15-Gunstock/blob/main/Pictures/Slicer%20Pics/CE3_Fixed%20grip%20cover%20-%20Ultimaker%20Cura%204_27_2022%2011_29_21%20AM.png)
+
+## Pump Shotgun
+
+The Pump Shotgun front half is something I set out to design purely because there was nothing else quite like it on the market. There were stock mechanisms on the market that could slide back and fourth, but to me, most of these claims of "pump action" seemed like a secondary byproduct to a primary function. I wanted a full out slam fire pump shotgun with and easy stroke and a spring powered return. The VR15 Pump shotgun front half does exactly what it set out to do, make an extremely satisfying pump shotgun stock for games with pump shotguns. Assembly is fairly high level and requires many extra components, so I would not recommend this as a first build. 
+
+![](https://github.com/ImmenseFiend/VR15-Gunstock/blob/main/Pictures/Slicer%20Pics/CE3_Fixed%20grip%20cover%20-%20Ultimaker%20Cura%204_27_2022%2011_35_13%20AM%20(2).png)
+![](https://github.com/ImmenseFiend/VR15-Gunstock/blob/main/Pictures/Slicer%20Pics/CE3_Fixed%20grip%20cover%20-%20Ultimaker%20Cura%204_27_2022%2011_36_06%20AM%20(2).png)
+
