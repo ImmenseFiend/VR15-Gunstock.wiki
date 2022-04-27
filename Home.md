@@ -76,6 +76,8 @@ There are two main magnet sizes used in this build. 10mm x 10mm cylinder magnets
 
 Because this is such a large project with many files, deciding which files you need can be very confusing. This section is a guide to helping you navigate the repository. For organization purposes, each full length stock is broken into 3 sections: Front Half, Core, and Buttstock, with your choice of rail between the Front Half and Core and between the Core and Buttstock. This section will hopefully clear up most confusion, but if you still have any questions, please don't hesitate to ask.
 
+**Important: The following slicer screen shots are only indicating the printing orientation for the parts. It also does not represent the quantity of parts needed and I also don't recommend printing all parts at the same time**
+
 # Front Half
 
 The Front Half of the stock has the most variation as it's features most heavily influence the gameplay. There are currently three main variants of Front Halves available
