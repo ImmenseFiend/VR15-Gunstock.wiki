@@ -84,13 +84,19 @@ The Front Half of the stock has the most variation as it's features most heavily
 
 The Hot Swap variants excel at games with climbing such as Population:One or Gunraiders. Their hallmark is the unique ability to detach the front half of the stock from the core, no sling required. This allows you to climb, revive your team mates, or anything that you can normally do without a stock. A plus side is that it's very lightweight. I have beaten Overkill in Beat Saber Expert mode with the stock on my controller in its detached mode as a proof of concept. When not using the front half of the stock, it connects to a waistband clip so its out of the way. Furthermore, there are two main versions of the Hot Swap Stock and the difference between them is purely aesthetic. The weight difference is negligible. 
 
-### OG
+### OG variant
 
-The OG variant is the first iteration of aesthetic grips. With a more "industrial" look to it as well as having rounded grips.
+The OG variant is the first iteration of aesthetic front grips. With a more "industrial" look to it as well as having rounded grips.
 
 ![](https://github.com/ImmenseFiend/VR15-Gunstock/blob/main/Pictures/Slicer%20Pics/CE3_Foregrip%20OG%2017.5mm%20-%20Ultimaker%20Cura%204_23_2022%2011_46_56%20AM%20(2).png)
 
 Fixed (Contractors, Onward, Zero Caliber, Pavlov)
+
+### V-Series variant
+
+The V-Series is the 2nd iteration of the aesthetic front grips. The name V-Series came from a voroni pattern, but my friend says it looked like Marvel comics character Venom, so the name stuck. The V-Series grips have an octagonal user contact which some people prefer. It comes down to preference.
+
+![](https://github.com/ImmenseFiend/VR15-Gunstock/blob/main/Pictures/Slicer%20Pics/CE3_V-Series%20Front%2017.5mm%20-%20Ultimaker%20Cura%204_27_2022%2011_01_03%20AM%20(2).png)
 
 Pump Shotgun 
 
