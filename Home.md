@@ -86,7 +86,7 @@ The Hot Swap variants excel at games with climbing such as Population:One or Gun
 
 ### OG
 
-The OG variant is the first iteration of aesthetic grips. With a more "industrial" look to it as well as having rounded
+The OG variant is the first iteration of aesthetic grips. With a more "industrial" look to it as well as having rounded grips.
 
 
 
